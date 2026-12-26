@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "SoundCloud RPC",
+  "version": "0.1.0",
+  "description": "Shows SoundCloud playback on Discord",
+  "content_scripts": [
+    {
+      "matches": ["https://soundcloud.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
